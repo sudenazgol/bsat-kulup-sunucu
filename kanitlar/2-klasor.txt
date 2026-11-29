@@ -1,0 +1,2 @@
+drwxrwxr-x 2 sudenaz kulup 4096 Kas 29 15:32 /srv/kulup
+kulup:x:1001:sudenaz
