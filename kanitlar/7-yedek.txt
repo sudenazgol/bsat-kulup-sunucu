@@ -1,0 +1,4 @@
+total 4,0K
+-rw-rw-r-- 1 sudenaz sudenaz 255 Kas 29 16:24 kulup-2026-11-29.tar.gz
+srv/kulup/
+srv/kulup/index.html
