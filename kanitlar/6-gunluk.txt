@@ -1,0 +1,8 @@
+Kas 29 15:37:02 ubuntu systemd[1]: Started A high performance web server and a reverse proxy server.
+Kas 29 15:41:29 ubuntu systemd[1]: Stopping A high performance web server and a reverse proxy server...
+Kas 29 15:41:29 ubuntu systemd[1]: Stopped A high performance web server and a reverse proxy server.
+Kas 29 15:41:29 ubuntu systemd[1]: Starting A high performance web server and a reverse proxy server...
+Kas 29 15:41:29 ubuntu systemd[1]: Started A high performance web server and a reverse proxy server.
+127.0.0.1 - - [29/Nov/2026:16:13:17 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/7.58.0"
+127.0.0.1 - - [29/Nov/2026:16:15:40 +0300] "GET / HTTP/1.1" 200 377 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:92.0) Gecko/20100101 Firefox/92.0"
+127.0.0.1 - - [29/Nov/2026:16:15:41 +0300] "GET /favicon.ico HTTP/1.1" 404 152 "http://localhost:8029/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:92.0) Gecko/20100101 Firefox/92.0"
